@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — The District</title>
+<meta name="description" content="The District Privacy Policy: what data we collect, how we use it, and your rights.">
+<link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="./index.html">The District</a>
+    <nav>
+      <a href="./privacy-policy.html" class="current">Privacy Policy</a>
+      <a href="./terms-of-service.html">Terms of Service</a>
+      <a href="./support.html">Support</a>
+      <a href="./delete-account.html">Delete My Account</a>
+    </nav>
+  </header>
+
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective / last updated: July 18, 2026</p>
+
+  <p>The District is currently operated by its founder as an early-access product ("The District," "we," "us," or "our"). A formal legal entity name will be published here once incorporation is complete. You can reach our privacy team at <a href="mailto:andrewvanwylen@gmail.com">andrewvanwylen@gmail.com</a> (interim contact while dedicated team inboxes are being set up).</p>
+
+  <p>The District is a national location-aware dating application, rolling out market-by-market starting in West Michigan (Holland, MI and Grand Rapids, MI). By design, it requires more sensitive data than a typical app — your real-time location, your photographs, and details about your identity and preferences. We collect the minimum we need, store it for the shortest practical time, and protect it with the technical measures described below.
+
+  <h2>1. Data we collect</h2>
+
+  <h3>1.1 Account &amp; identity data</h3>
+  <ul>
+    <li><strong>Phone number</strong> (primary identifier; verified via SMS one-time-code via our SMS provider).</li>
+    <li><strong>Hashed phone number</strong> (we keep an irreversible hash of your phone number — see Retention below — so that banned accounts cannot rejoin).</li>
+    <li><strong>Email address</strong> (collected if you sign in with Apple or Google).</li>
+    <li><strong>Date of birth</strong> (used to confirm you meet our 21+ minimum age and to display your age to other Members).</li>
+    <li><strong>Profile information you provide:</strong> first name, occupation, bio, gender identity, interests, and any preferences/dealbreakers you set.</li>
+    <li><strong>Photos</strong> you upload to your profile.</li>
+  </ul>
+
+  <h3>1.2 Location data</h3>
+  <ul>
+    <li><strong>What we collect:</strong> your device's GPS coordinates while the app is in use or has background-location permission. Coordinates are sent to our server every ~10 minutes while you are within an active District (or have crossed a District boundary).</li>
+    <li><strong>What we do with coordinates:</strong> they are processed in real-time on our server to determine which <strong>District</strong> (e.g., a venue or neighborhood) you are in. We process but do not retain coordinates — once your District is resolved, the coordinates are discarded and never written to long-term storage.</li>
+    <li><strong>What we do store:</strong> which District you entered, the time you entered, and the time you exited. This presence record is what powers the app's discovery features.</li>
+    <li><strong>Aggregation in Pulse:</strong> the live "Pulse" feature shows aggregate Member activity in a District. We never expose another Member's individual location to you, nor yours to them. Aggregated counts are only shown when the local count is at least five Members, to prevent identifying any single person.</li>
+    <li><strong>Off-switch:</strong> disabling location at the OS level disables the District-discovery and Pulse features. You can still use messaging features with people you've already matched with.</li>
+  </ul>
+
+  <h3>1.3 Activity data</h3>
+  <ul>
+    <li>Swipes (likes and passes) and the resulting matches.</li>
+    <li>Messages you exchange with matches.</li>
+    <li>Reports and blocks you submit.</li>
+    <li>App-usage telemetry (screens viewed, features used) — used to improve the product and detect abuse.</li>
+  </ul>
+
+  <h3>1.4 Device &amp; technical data</h3>
+  <ul>
+    <li>Device model, OS version, app version.</li>
+    <li>IP address (used for security, fraud prevention, and approximate region detection).</li>
+    <li>Crash logs and performance metrics.</li>
+  </ul>
+
+  <h3>1.5 Data we do not collect</h3>
+  <ul>
+    <li>We do not request access to your contacts, calendar, microphone, or files.</li>
+    <li>We do not purchase data about you from third-party data brokers.</li>
+    <li>We do not share location data with advertisers under any circumstances.</li>
+  </ul>
+
+  <h2>2. How we use your data</h2>
+
+  <div class="table-scroll">
+  <table>
+    <thead><tr><th>Purpose</th><th>Data used</th><th>Legal basis (GDPR)</th></tr></thead>
+    <tbody>
+      <tr><td>Verifying you are a real person and 21+</td><td>Phone, ID providers, date of birth</td><td>Contract</td></tr>
+      <tr><td>Showing you potential matches based on shared Districts</td><td>Profile, presence records</td><td>Contract</td></tr>
+      <tr><td>Operating the messaging product</td><td>Messages, profile</td><td>Contract</td></tr>
+      <tr><td>Detecting and preventing abuse, fraud, harassment</td><td>All of the above</td><td>Legitimate interest</td></tr>
+      <tr><td>Complying with court orders or legal requests</td><td>As required</td><td>Legal obligation</td></tr>
+      <tr><td>Improving the product (aggregate analytics)</td><td>De-identified telemetry</td><td>Legitimate interest</td></tr>
+      <tr><td>Sending product updates and safety alerts</td><td>Phone, email</td><td>Legitimate interest</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p>We do not sell your personal information. We do not use your photos, bio, or messages to train third-party AI models.</p>
+
+  <h2>3. Sharing &amp; disclosure</h2>
+  <ul>
+    <li><strong>With other Members:</strong> the profile information you choose to make visible (first name, age, photos, bio, occupation, interests) and the <strong>District</strong> (not exact coordinates) you have shared with them through co-presence.</li>
+    <li><strong>With service providers:</strong> we use vendors for SMS delivery (<strong>Twilio</strong> — your phone number is delivered to and verified by Twilio per their Privacy Policy), authentication (Supabase), photo storage (Supabase Storage), error reporting (Sentry, when configured), image moderation (a vendor to be named once integrated), and points-of-interest data (a vendor to be named once integrated, for venue boundaries). These vendors are contractually limited to processing your data on our instructions.</li>
+    <li><strong>In response to legal process:</strong> we will respond to valid subpoenas, court orders, and similar legal requests, and we will notify you unless prohibited from doing so by law.</li>
+    <li><strong>In a corporate transaction:</strong> if The District is acquired, your data will transfer subject to this policy or a successor with materially equivalent protections.</li>
+  </ul>
+
+  <h2>4. User-generated content</h2>
+  <p>You retain ownership of the photos, bio, messages, and reports you submit. By uploading them, you grant The District a worldwide, royalty-free, non-exclusive license to host, display, and process them solely for the purpose of operating the service. This license ends when you delete the content or your account, except that we may retain content for a reasonable period to comply with legal obligations or to enforce our Terms.</p>
+  <p>We may remove content that violates our Terms of Service or applicable law. Egregious violations (CSAM, threats of violence, etc.) are reported to law enforcement and to the National Center for Missing &amp; Exploited Children where applicable.</p>
+
+  <h2>5. Your rights</h2>
+  <p>Depending on where you live, you may have the right to:</p>
+  <ul>
+    <li><strong>Access</strong> the data we hold about you.</li>
+    <li><strong>Correct</strong> inaccurate data.</li>
+    <li><strong>Delete</strong> your data ("right to be forgotten" / CCPA delete). You can do this from inside the app via the "Delete my account" option in your Profile, or via the <a href="./delete-account.html">web deletion-request page</a>.</li>
+    <li><strong>Object</strong> to certain processing or <strong>withdraw consent.</strong></li>
+    <li><strong>Opt out</strong> of the sale or sharing of personal information (CCPA — note: we do not sell your personal information).</li>
+  </ul>
+  <p>Data portability (the right to receive an export of your data in a machine-readable format) is on our roadmap and will be added to this policy once the export mechanism ships. In the interim, you may request a copy of your data by contacting the address below, and we will fulfill manually within the 30-day window described in Section 6.</p>
+  <p>Submit any of these requests to <a href="mailto:andrewvanwylen@gmail.com">andrewvanwylen@gmail.com</a>. We will respond within 30 days. We may need to verify your identity (typically via the phone number on the account) before processing.</p>
+
+  <h2>6. Retention</h2>
+
+  <div class="table-scroll">
+  <table>
+    <thead><tr><th>Category</th><th>Retention</th></tr></thead>
+    <tbody>
+      <tr><td>Account data</td><td>Until you delete your account, plus 30 days for deletion verification</td></tr>
+      <tr><td>Match and message history</td><td>Same as account data; preserved as long as both Members remain matched</td></tr>
+      <tr><td>Presence records (which District, when)</td><td>90-day rolling window</td></tr>
+      <tr><td>Pre-presence GPS coordinates</td><td><strong>Not stored.</strong> Processed in real-time and discarded.</td></tr>
+      <tr><td>Hashed phone numbers (after account deletion)</td><td>Indefinitely, to prevent banned users from rejoining</td></tr>
+      <tr><td>Crash logs</td><td>90 days</td></tr>
+      <tr><td>Backups</td><td>35 days</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p>Account deletion is permanent and removes you from any matched Member's match list. We retain your hashed phone number indefinitely after account deletion to prevent rejoining if you were banned. The hash uses an HMAC with a server-side secret and is irreversible — we cannot recover the underlying phone number.</p>
+  <p><strong>Legal basis for indefinite hashed-phone retention:</strong> GDPR Article 6(1)(f) — legitimate interests in fraud and abuse prevention. The hash is used only for collision detection at signup (refusing a new account whose phone hashes to a value already on the ban list). We do not use this data for any other purpose. We periodically review the necessity of indefinite retention and may add a time-bounded purge in the future. To challenge or inquire about a specific retention, contact us at the address in Section 9; you have the right to lodge a complaint with your local supervisory authority.</p>
+
+  <h2>7. Security</h2>
+  <p>We use industry-standard measures including TLS in transit, encryption at rest, row-level security on our database, and least-privilege access for our team. Account access requires phone-number verification. No system is perfectly secure; we maintain an incident-response plan and will notify affected users and regulators in line with applicable breach-notification laws.</p>
+
+  <h2>8. Eligibility &amp; minors</h2>
+  <p>The District is for adults. <strong>You must be at least 21 years old to use the service.</strong> This is enforced at signup, in your profile editor, and as a database constraint.</p>
+  <p>If we discover an account belonging to anyone under 21, we delete it immediately. For accounts belonging to minors (anyone under 18), we will additionally report to appropriate authorities where required by law and to the National Center for Missing &amp; Exploited Children where applicable.</p>
+  <p>If you believe an underage person is using The District, contact <a href="mailto:andrewvanwylen@gmail.com">andrewvanwylen@gmail.com</a>.</p>
+
+  <h2>9. International transfers</h2>
+  <p>Your data is processed primarily in the United States (our infrastructure runs on Supabase, hosted in a U.S. region). Where we transfer data internationally (for example, to a vendor based in another region), we rely on Standard Contractual Clauses or other lawful transfer mechanisms. We do not currently operate in the European Economic Area, so a Data Protection Officer has not been designated; this will be revisited if and when we expand there.</p>
+
+  <h2>10. Changes to this policy</h2>
+  <p>We will notify you of material changes via in-app notice and email at least 30 days before they take effect. Continued use after the effective date constitutes acceptance.</p>
+  <p>When we expand our privacy capabilities (for example, when additional Phantom Protocol roadmap items ship — further on-device geofencing, additional aggregation guarantees), we will update this policy and notify you in advance.</p>
+
+  <h2>11. Contact</h2>
+  <ul>
+    <li><strong>Privacy questions:</strong> <a href="mailto:andrewvanwylen@gmail.com">andrewvanwylen@gmail.com</a></li>
+    <li><strong>Safety concerns:</strong> <a href="mailto:andrewvanwylen@gmail.com">andrewvanwylen@gmail.com</a></li>
+    <li><strong>Mailing address:</strong> to be published here once a registered business address is established. In the interim, reach us at the email above.</li>
+  </ul>
+
+  <div class="notice">
+    All contact points on this page currently route to <strong>andrewvanwylen@gmail.com</strong> as an interim measure while dedicated team inboxes (<code>privacy@</code>, <code>safety@</code>) are set up on a registered domain. This page will be updated when that happens.
+  </div>
+
+  <footer class="site-footer">
+    &copy; 2026 The District. All rights reserved. &middot; <a href="./index.html">Back to Legal &amp; Support</a>
+  </footer>
+</div>
+</body>
+</html>

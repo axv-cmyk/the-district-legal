@@ -1,0 +1,224 @@
+/* The District — shared stylesheet for legal/support pages.
+   Plain, boring, dependency-free CSS. Dark-friendly, mobile-first. */
+
+:root {
+  --bg: #0F1115;
+  --bg-raised: #171A21;
+  --text: #E8E9ED;
+  --text-muted: #A3A8B4;
+  --border: #2A2E38;
+  --link: #8FB4FF;
+  --link-visited: #B79CFF;
+  --accent: #D9B25E;
+  --max-width: 760px;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #FAFAF8;
+    --bg-raised: #FFFFFF;
+    --text: #1C1E22;
+    --text-muted: #5B6070;
+    --border: #DDE0E6;
+    --link: #1A56DB;
+    --link-visited: #6B3FA0;
+    --accent: #8A6A1E;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.55;
+  font-size: 17px;
+}
+
+.wrap {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+header.site-header {
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+}
+
+header.site-header .brand {
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  color: var(--text);
+}
+
+header.site-header nav {
+  margin-top: 10px;
+  font-size: 0.92rem;
+}
+
+header.site-header nav a {
+  color: var(--text-muted);
+  text-decoration: none;
+  margin-right: 14px;
+}
+
+header.site-header nav a:hover,
+header.site-header nav a.current {
+  color: var(--link);
+  text-decoration: underline;
+}
+
+h1 {
+  font-size: 1.6rem;
+  line-height: 1.3;
+  margin: 0 0 6px;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin: 2em 0 0.6em;
+  padding-top: 0.4em;
+  border-top: 1px solid var(--border);
+}
+
+h2:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
+
+h3 {
+  font-size: 1.02rem;
+  margin: 1.4em 0 0.5em;
+  color: var(--text);
+}
+
+p, li {
+  color: var(--text);
+}
+
+.meta {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin: 0 0 1.6em;
+}
+
+.notice {
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 6px;
+  padding: 14px 16px;
+  margin: 1.4em 0;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+a {
+  color: var(--link);
+}
+
+a:visited {
+  color: var(--link-visited);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+  font-size: 0.92rem;
+}
+
+th, td {
+  text-align: left;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  vertical-align: top;
+}
+
+th {
+  background: var(--bg-raised);
+  font-weight: 600;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+ul, ol {
+  padding-left: 1.3em;
+}
+
+.step-list li {
+  margin-bottom: 0.6em;
+}
+
+.button {
+  display: inline-block;
+  background: var(--accent);
+  color: #14151A;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  margin: 0.6em 0;
+}
+
+.button:visited {
+  color: #14151A;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+  margin: 1.5em 0;
+}
+
+.card {
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px 18px;
+}
+
+.card h2 {
+  border-top: none;
+  padding-top: 0;
+  margin-top: 0;
+  font-size: 1.05rem;
+}
+
+.card p {
+  margin: 0.4em 0 0;
+  color: var(--text-muted);
+  font-size: 0.93rem;
+}
+
+footer.site-footer {
+  margin-top: 3em;
+  padding-top: 1.2em;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+code {
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1px 5px;
+  font-size: 0.9em;
+}
